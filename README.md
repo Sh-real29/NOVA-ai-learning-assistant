@@ -40,7 +40,7 @@ streamlit run app.py
 
 ## Live Demo
 
-[Add your current ngrok link here — note: free ngrok links expire when the Colab session ends, so re-deploy and update this link before sharing]
+https://happily-staring-engaged.ngrok-free.dev
 
 ## Project Context
 
